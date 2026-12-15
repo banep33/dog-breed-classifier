@@ -49,7 +49,8 @@ jobs:
             check rules /m/alerts.yml
 
       - name: Grafana dashboard je ispravan JSON
-        run: python -c "import json,sys; d=json.load(open('monitoring/grafana/dashboards/dog-breeds.json')); print(f\"{d['title']}: {len(d['panels'])} panela\")"
+        run: |
+          python -c "import json,sys; d=json.load(open('monitoring/grafana/dashboards/dog-breeds.json')); print(f\"{d['title']}: {len(d['panels'])} panela\")"
 
   # ---------------------------------------------------------------- servis
   servis:
