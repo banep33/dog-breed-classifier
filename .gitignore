@@ -34,3 +34,10 @@ data/kaggle/
 
 # licne beleske i handoff dokumenti (ne idu na git)
 beleske/
+
+# Office dokumenti (tehnicka dokumentacija, pregledi) -- ne idu na git ni iz jednog foldera
+*.docx
+*.doc
+*.odt
+*.pdf
+~$*

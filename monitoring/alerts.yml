@@ -31,7 +31,7 @@ groups:
   - name: performanse
     rules:
 
-      # Budzet iz zadatka je p95 < 100 ms. Izmereno u Dockeru: 48,8 ms. Alarm na 100 ms
+      # Latencijski budzet je p95 < 100 ms. Izmereno u Dockeru: 48,8 ms. Alarm na 100 ms
       # znaci "potrosena je cela rezerva od 2x", ne "malo je sporije".
       - alert: LatencijaIznadBudzeta
         expr: histogram_quantile(0.95, sum(rate(dog_predict_latency_seconds_bucket[5m])) by (le)) > 0.1

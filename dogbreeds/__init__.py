@@ -1,4 +1,4 @@
-"""kp-dog-breeds: prepoznavanje rase psa sa fotografije (120 rasa, top-3 odgovora)."""
+"""dog-breed-classifier: prepoznavanje rase psa sa fotografije (120 rasa, top-3 odgovora)."""
 
 __version__ = "0.1.0"
 

@@ -16,7 +16,7 @@ ZASTO BAS OVAKO
   deo prostora koji nesto znaci.
 * **MedianPruner.** Trial koji je posle k epoha ispod medijane dotadasnjih trial-ova u
   istoj epohi se prekida. Kod fine-tuninga to je razlika izmedju 3 h i 5 h.
-* **Optimizujemo top-3** (`metrics.SELECTION_METRIC`), jer zadatak trazi prikaz tri
+* **Optimizujemo top-3** (`metrics.SELECTION_METRIC`), jer korisnik vidi tri
   odgovora. Top-1 se pamti kao `user_attr` i razresava izjednacenje (`selection_key`).
 * **SAMO val skup.** Nijedan trial ne vidi test -- inace bi prijavljeni broj bio
   rezultat pretrage nad testom, a ne postena procena.

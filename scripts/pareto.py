@@ -5,7 +5,7 @@ Spaja dva nezavisna merenja:
   * latencija      reports/latency_candidates.json (scripts/benchmark_candidates.py)
 
 Zašto Pareto, a ne "najbolji model"? Zato što "dovoljno mali da radi brzo" i
-"dovoljno veliki za visoku preciznost" iz zadatka nisu jedan cilj nego dva, i
+"dovoljno veliki za visoku preciznost" iz zahteva nisu jedan cilj nego dva, i
 između njih postoji razmena. Model je **dominiran** ako postoji drugi koji je
 istovremeno i brži i tačniji — takve odbacujemo bez diskusije. Ostatak je
 Pareto granica i tu odluka postaje poslovna, ne tehnička.

@@ -99,7 +99,7 @@ def proveri_docker() -> None:
         if len(delovi) >= 3:
             nadjeni[delovi[0]] = (delovi[1], delovi[2])
 
-    for ime in ("kp-dog-service", "kp-dog-prometheus", "kp-dog-grafana"):
+    for ime in ("dog-service", "dog-prometheus", "dog-grafana"):
         if ime not in nadjeni:
             red(PAD, ime, "kontejner ne postoji -- `docker compose up -d`")
         elif nadjeni[ime][0] != "running":
@@ -222,7 +222,7 @@ def proveri_grafanu() -> None:
         for x in ds:
             red(OK, "izvor podataka", f"{x['name']} -> {x['url']}")
 
-    d = dohvati(f"{GRAFANA}/api/dashboards/uid/kp-dog-breeds")
+    d = dohvati(f"{GRAFANA}/api/dashboards/uid/dog-breed-classifier")
     if not d:
         red(PAD, "panel", "nije ucitan -- proveri monitoring/grafana/provisioning/")
         return
@@ -236,7 +236,7 @@ def proveri_grafanu() -> None:
     red(PAD if stari else OK, "izrazi bez clamp_min",
         f"NASAO u: {stari}" if stari else "ok -- nijedan panel ne koristi clamp_min")
 
-    print(f"\n     -> {GRAFANA}/d/kp-dog-breeds/")
+    print(f"\n     -> {GRAFANA}/d/dog-breed-classifier/")
 
 
 # ---------------------------------------------------------------- main

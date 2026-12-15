@@ -13,7 +13,7 @@ services:
 
   dog-service:
     build: .
-    container_name: kp-dog-service
+    container_name: dog-service
     ports:
       - "8001:8000"
     environment:
@@ -28,7 +28,7 @@ services:
 
   prometheus:
     image: prom/prometheus:v2.54.1
-    container_name: kp-dog-prometheus
+    container_name: dog-prometheus
     ports:
       - "9090:9090"
     command:
@@ -46,7 +46,7 @@ services:
 
   grafana:
     image: grafana/grafana:11.2.0
-    container_name: kp-dog-grafana
+    container_name: dog-grafana
     ports:
       - "3000:3000"
     environment:

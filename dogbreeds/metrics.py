@@ -7,8 +7,8 @@ import torch
 import torch.nn.functional as F
 
 
-# Po čemu se bira "najbolja" epoha, najbolji LR i najbolji HPO trial. Zadatak traži
-# prikaz TRI odgovora, pa je top-3 poslovna metrika; biranje po top-1 optimizuje nešto
+# Po čemu se bira "najbolja" epoha, najbolji LR i najbolji HPO trial. Korisnik vidi
+# TRI odgovora, pa je top-3 poslovna metrika; biranje po top-1 optimizuje nešto
 # što korisnik nikad ne vidi samo za sebe. Jedno mesto za sve module.
 SELECTION_METRIC = "top3"
 

@@ -61,7 +61,7 @@ echo.
 docker compose ps
 echo.
 echo   Otvaram Grafana panel...
-start http://127.0.0.1:3000/d/kp-dog-breeds/
+start http://127.0.0.1:3000/d/dog-breed-classifier/
 echo.
 echo   Panel je prazan dok nema prometa. Posalji nesto:
 echo     testiraj.bat http://127.0.0.1:8001

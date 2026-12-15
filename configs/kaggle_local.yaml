@@ -4,10 +4,10 @@
 # (`kaggle competitions download`), dok kaggle.yaml gadja /kaggle/input unutar
 # Kaggle notebook-a.
 #
-# Zasto uopste oba dataseta: Kaggle set je tacno onaj iz teksta zadatka
+# Zasto uopste oba dataseta: Kaggle set je originalni Dog Breed Identification skup
 # ("preko 10.000 fotografija"), a Stanford Dogs (configs/local.yaml) je njegov
 # nadskup sa 20.580 slika istih 120 rasa. Isti kod radi nad oba, pa prijavljujemo
-# obe tabele -- Kaggle zbog vernosti zadatku, Stanford jer vise podataka = bolji model.
+# obe tabele -- Kaggle zbog vernosti originalnoj specifikaciji, Stanford jer vise podataka = bolji model.
 base: baseline.yaml
 
 data:

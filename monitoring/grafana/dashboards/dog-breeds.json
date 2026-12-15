@@ -1,7 +1,7 @@
 {
-  "uid": "kp-dog-breeds",
+  "uid": "dog-breed-classifier",
   "title": "Prepoznavanje rase psa — produkcija",
-  "tags": ["kp-dog-breeds"],
+  "tags": ["dog-breed-classifier"],
   "timezone": "browser",
   "editable": true,
   "schemaVersion": 39,
@@ -67,7 +67,7 @@
     {
       "type": "stat",
       "title": "p95 latencija",
-      "description": "Budzet iz zadatka je 100 ms. Izmereno u Dockeru: 48,8 ms.",
+      "description": "Latencijski budzet je 100 ms. Izmereno u Dockeru: 48,8 ms.",
       "datasource": { "type": "prometheus", "uid": "prom-dog" },
       "gridPos": { "h": 4, "w": 4, "x": 8, "y": 1 },
       "targets": [

@@ -47,4 +47,4 @@ output:
 
 logging:
   wandb: false                     # true + `wandb login` za praćenje eksperimenata
-  wandb_project: kp-dog-breeds
+  wandb_project: dog-breed-classifier

@@ -29,7 +29,7 @@ MAX_UPLOAD_BYTES = int(os.environ.get("DOG_MAX_UPLOAD_BYTES", 8 * 1024 * 1024))
 MAX_IMAGE_PIXELS = int(os.environ.get("DOG_MAX_IMAGE_PIXELS", 50_000_000))
 ALLOWED_TYPES = {"image/jpeg", "image/png", "image/webp", "image/bmp"}
 
-# Gornja granica vremena odgovora. Budzet iz zadatka je p95 < 100 ms; 5 s je zastita
+# Gornja granica vremena odgovora. Latencijski budzet je p95 < 100 ms; 5 s je zastita
 # od patoloskog ulaza, ne radna vrednost.
 PREDICT_TIMEOUT_S = float(os.environ.get("DOG_PREDICT_TIMEOUT_S", 5.0))
 ORT_THREADS = int(os.environ.get("DOG_ORT_THREADS", 4))

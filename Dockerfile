@@ -5,8 +5,8 @@
 #     python -m dogbreeds.export --checkpoint runs/<run>/best.pt --out artifacts
 #     python scripts/export_notdog.py
 #
-#     docker build -t kp-dog-breeds .
-#     docker run --rm -p 8000:8000 kp-dog-breeds
+#     docker build -t dog-breed-classifier .
+#     docker run --rm -p 8000:8000 dog-breed-classifier
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
